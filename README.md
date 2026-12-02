@@ -23,3 +23,4 @@ salem-mineral-dl-segmentation/
     ├── train.py
     ├── predict.py
     └── evaluate.py
+
