@@ -1,0 +1,26 @@
+# Python version used in the uploaded notebook: 3.11.18
+
+# Numerical and data processing
+numpy
+pandas
+scipy
+
+# Geospatial processing
+rasterio
+geopandas
+shapely
+pyproj
+fiona
+
+# Machine learning and evaluation
+scikit-learn
+
+# Deep learning
+torch
+albumentations
+
+# Visualization
+matplotlib
+
+# Progress bars
+tqdm
