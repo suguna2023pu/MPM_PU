@@ -1,0 +1,34 @@
+project:
+  name: salem_mineral_segmentation
+  crs: EPSG:32644
+  random_seed: 42
+
+data:
+  patch_size: 128
+  patch_stride: 64
+  input_channels: 26
+  output_channels: 1
+  split:
+    train: 0.70
+    val: 0.15
+    test: 0.15
+
+model:
+  architecture: unet
+
+training:
+  batch_size: 16
+  epochs: 50
+  learning_rate: 0.001
+  loss: weighted_bce_dice
+  positive_class_weight: 45.0
+
+prediction:
+  threshold: 0.30
+  full_map: true
+
+output:
+  directory: results/unet
+  save_model: true
+  save_predictions: true
+  save_metrics: true
