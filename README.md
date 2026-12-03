@@ -11,7 +11,7 @@ This repository provides a modular workflow to:
 
 ## Repository Structure
 ```text
-salem-mineral-dl-segmentation/
+MPM_PU/
 ├── LICENSE
 ├── README.md
 ├── requirements.txt
