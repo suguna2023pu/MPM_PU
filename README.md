@@ -1,4 +1,4 @@
-# salem-mineral-dl-segmentation
+# MPM_PU
 
 Companion code and reproducible workflow for the manuscript **Multi-Source Geospatial Data Integration and Deep Learning-Based Segmentation for Mineral Identification and Mapping in Salem District, Tamil Nadu, India** (*Computers & Geosciences*).
 
